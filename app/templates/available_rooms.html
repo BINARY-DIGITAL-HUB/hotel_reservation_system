@@ -224,7 +224,7 @@
 
                     <!-- ROOM IMAGE -->
                     {% if room.image %}
-                        <img src="{{ url_for('static', filename='uploads/rooms/' ~ room.image) }}" class="room-image" alt="{{ room.room_type }} Room">
+                        <img src="{{ url_for('static', filename='rooms/' ~ room.image) }}" class="room-image" alt="{{ room.room_type }} Room">
                     {% else %}
                         <div class="bg-light d-flex justify-content-center align-items-center room-image">
                             <div class="text-center text-muted">
